@@ -1,1 +1,1 @@
-{"name":"Panel Manhwa Reader","short_name":"Panel","start_url":"./index.html","display":"standalone","background_color":"#101014","theme_color":"#101014","icons":[]}
+{"name":"Panel — Personal Manhwa Reader","short_name":"Panel","start_url":"./","scope":"./","display":"standalone","background_color":"#0b0b10","theme_color":"#0b0b10","description":"A private, offline-first personal manhwa library."}
