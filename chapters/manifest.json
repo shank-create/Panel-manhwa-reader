@@ -7,7 +7,7 @@
       "chapters": [
         {
           "id": "chapter-01",
-          "name": "Chapter 1 — The Execution",
+          "name": "Chapter 1 \u2014 The Execution",
           "pages": [
             "chapters/the-last-regression/chapter-01/panel-001.jpg.b64",
             "chapters/the-last-regression/chapter-01/panel-002.jpg.b64",
@@ -59,7 +59,7 @@
         },
         {
           "id": "chapter-02",
-          "name": "Chapter 2 — Nineteen",
+          "name": "Chapter 2 \u2014 Nineteen",
           "pages": [
             "chapters/the-last-regression/chapter-02/panel-001.jpg.b64",
             "chapters/the-last-regression/chapter-02/panel-002.jpg.b64",
@@ -94,6 +94,48 @@
             "chapters/the-last-regression/chapter-02/panel-031.jpg.b64",
             "chapters/the-last-regression/chapter-02/panel-032.jpg.b64",
             "chapters/the-last-regression/chapter-02/panel-033.jpg.b64"
+          ]
+        },
+        {
+          "id": "chapter-03",
+          "name": "Chapter 3 \u2014 Lowmarket",
+          "pages": [
+            "chapters/the-last-regression/chapter-03/panel-001.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-002.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-003.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-004.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-005.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-006.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-007.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-008.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-009.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-010.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-011.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-012.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-013.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-014.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-015.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-016.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-017.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-018.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-019.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-020.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-021.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-022.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-023.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-024.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-025.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-026.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-027.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-028.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-029.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-030.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-031.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-032.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-033.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-034.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-035.jpg.b64",
+            "chapters/the-last-regression/chapter-03/panel-036.jpg.b64"
           ]
         }
       ],
