@@ -7,7 +7,7 @@
       "chapters": [
         {
           "id": "chapter-01",
-          "name": "Chapter 1 \u2014 The Execution",
+          "name": "Chapter 1 — The Execution",
           "pages": [
             "chapters/the-last-regression/chapter-01/panel-001.jpg.b64",
             "chapters/the-last-regression/chapter-01/panel-002.jpg.b64",
@@ -59,7 +59,7 @@
         },
         {
           "id": "chapter-02",
-          "name": "Chapter 2 \u2014 Nineteen",
+          "name": "Chapter 2 — Nineteen",
           "pages": [
             "chapters/the-last-regression/chapter-02/panel-001.jpg.b64",
             "chapters/the-last-regression/chapter-02/panel-002.jpg.b64",
@@ -98,7 +98,7 @@
         },
         {
           "id": "chapter-03",
-          "name": "Chapter 3 \u2014 Lowmarket",
+          "name": "Chapter 3 — Lowmarket",
           "pages": [
             "chapters/the-last-regression/chapter-03/panel-001.jpg.b64",
             "chapters/the-last-regression/chapter-03/panel-002.jpg.b64",
@@ -136,6 +136,29 @@
             "chapters/the-last-regression/chapter-03/panel-034.jpg.b64",
             "chapters/the-last-regression/chapter-03/panel-035.jpg.b64",
             "chapters/the-last-regression/chapter-03/panel-036.jpg.b64"
+          ]
+        },
+        {
+          "id": "chapter-04",
+          "name": "Chapter 4 — The Thief on the Roof",
+          "pages": [
+            "chapters/the-last-regression/chapter-04/panel-001.jpg.b64",
+            "chapters/the-last-regression/chapter-04/panel-002.jpg.b64",
+            "chapters/the-last-regression/chapter-04/panel-003.jpg.b64",
+            "chapters/the-last-regression/chapter-04/panel-004.jpg.b64",
+            "chapters/the-last-regression/chapter-04/panel-005.jpg.b64",
+            "chapters/the-last-regression/chapter-04/panel-006.jpg.b64",
+            "chapters/the-last-regression/chapter-04/panel-007.jpg.b64",
+            "chapters/the-last-regression/chapter-04/panel-008.jpg.b64",
+            "chapters/the-last-regression/chapter-04/panel-009.jpg.b64",
+            "chapters/the-last-regression/chapter-04/panel-010.jpg.b64",
+            "chapters/the-last-regression/chapter-04/panel-011.jpg.b64",
+            "chapters/the-last-regression/chapter-04/panel-012.jpg.b64",
+            "chapters/the-last-regression/chapter-04/panel-013.jpg.b64",
+            "chapters/the-last-regression/chapter-04/panel-014.jpg.b64",
+            "chapters/the-last-regression/chapter-04/panel-015.jpg.b64",
+            "chapters/the-last-regression/chapter-04/panel-016.jpg.b64",
+            "chapters/the-last-regression/chapter-04/panel-017.jpg.b64"
           ]
         }
       ],
