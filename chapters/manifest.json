@@ -3,7 +3,7 @@
     {
       "id": "the-last-regression",
       "title": "The Last Regression",
-      "note": "Dark fantasy regression",
+      "note": "In Sorrowgate, the dead must be mourned by bell before dawn, or they rise. Kael Veyr uncovered a terrible secret: some bells are silenced on purpose. For that, the three people he loved most sent him to the scaffold. Now he has woken ten years in the past, with every memory intact and a black thread tied to his heart. This time, the bells will ring",
       "chapters": [
         {
           "id": "chapter-01",
@@ -57,7 +57,9 @@
             "chapters/the-last-regression/chapter-01/panel-046.jpg.b64"
           ]
         }
-      ]
+      ],
+      "summary": "In Sorrowgate, the dead must be mourned by bell before dawn, or they rise. Kael Veyr uncovered a terrible secret: some bells are silenced on purpose. For that, the three people he loved most sent him to the scaffold. Now he has woken ten years in the past, with every memory intact and a black thread tied to his heart. This time, the bells will ring",
+      "cover": "chapters/the-last-regression/cover.jpg.b64"
     }
   ]
 }
